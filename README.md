@@ -16,6 +16,7 @@
 - **[liquid-glass-cursor](https://github.com/jassuwu/liquid-glass-cursor)** — a cursor that refracts the page
 - **[subway-cursors](https://github.com/jassuwu/subway-cursors)** — subway surfers in a cursor panel, only while the agent thinks
 - **[aula-f75-max-playground](https://github.com/jassuwu/aula-f75-max-playground)** — the aula f75 max as an 80-pixel screen. snake on it, bad apple on it
+- **[misclick](https://github.com/jassuwu/misclick)** — your cursor is the character. seven ways to fight your friends with it
 
 [![every account, one quilt](https://quilt.jass.gg/u/jassuwu,jassucyd.svg)](https://quilt.jass.gg/?u=jassuwu,jassucyd)
 
