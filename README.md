@@ -18,6 +18,7 @@
 - **[aula-f75-max-playground](https://github.com/jassuwu/aula-f75-max-playground)** — the aula f75 max as an 80-pixel screen. snake on it, bad apple on it
 - **[misclick](https://github.com/jassuwu/misclick)** — your cursor is the character. seven ways to fight your friends with it
 - **[haboku](https://github.com/jassuwu/haboku)** — a brush writes a giant kanji, you and your friends fight on it
+- **[rasanai](https://github.com/jassuwu/rasanai)** — delightful tamil experiences. bus stop in the rain, glue off your palm
 
 [![every account, one quilt](https://quilt.jass.gg/u/jassuwu,jassucyd.svg)](https://quilt.jass.gg/?u=jassuwu,jassucyd)
 
